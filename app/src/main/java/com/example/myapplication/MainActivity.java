@@ -2,6 +2,7 @@ package com.example.myapplication;
 
 import static android.view.View.VISIBLE;
 
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.util.Patterns;
@@ -146,9 +147,9 @@ public class MainActivity extends AppCompatActivity {
         boolean wantsNotifications = notifications.isChecked();
         String shownNotifications = "Notifications: " + (wantsNotifications ? "Yes" : "No");
 
+        Intent intent = new Intent(MainActivity.this, detailsScreen.class);
+        startActivity(intent);
 
-        String all= shownGivenFirstName+ "\n" + shownGivenLastName+ "\n" + shownGivenEmail+ "\n" + shownGivenGrade+"\n"+shownMajor+"\n"+shownNotifications;
-        studentcard.setText(all);
 
         turnVisible();
         student student = new student(
@@ -160,8 +161,14 @@ public class MainActivity extends AppCompatActivity {
                 terms_conditions.isChecked(),
                 notifications.isChecked()
         );
+        studentcard.setText(student.getFormattedDetails());
         SharedPreferences.Editor editor = sharedPreferences.edit();
-        editor.putString(KEY_STUDENT_DATA, all);
+        editor.putString(KEY_STUDENT_DATA, student.getFormattedDetails());
+        editor.putString("key_first_name", givenFirstName);
+        editor.putString("key_last_name", givenLastName);
+        editor.putBoolean("key_notifications", notifications.isChecked());
+        editor.putString("key_grade", givenGrade);
+        editor.putString("key_major", major);
         editor.apply();
     }
 
@@ -191,6 +198,7 @@ public class MainActivity extends AppCompatActivity {
             return null;
         return Major_spinner.getSelectedItem().toString();
     }
+
 
 
 

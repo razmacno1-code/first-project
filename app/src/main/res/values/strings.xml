@@ -41,5 +41,35 @@
     <string name="error_grade">You didnt choose a grade</string>
     <string name="error_major">You didnt choose a major</string>
     <string name="error_terms">You must agree to the terms and conditions</string>
+    <!-- מסך פרטים ומסך עריכה -->
+    <string name="details_title">Student Details</string>
+    <string name="button_edit">Edit</string>
+    <string name="button_save">Save</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="edit_title">Edit Student Details</string>
 
+    <!-- מפתחות לבניית טקסט הפרטים בקוד -->
+    <string name="default_grade_not_selected">Not selected</string>
+    <string name="yes_text">Yes</string>
+    <string name="no_text">No</string>
+    <string name="no_data_available">No data available</string>
+
+    <string name="first_name_hint">First name</string>
+    <string name="last_name_hint">Last name</string>
+    <!-- כפתורי מסך פרטים -->
+    <string name="button_email">Send Email</string>
+    <string name="button_share">Share Details</string>
+
+    <!-- מייל ושיתוף -->
+    <string name="email_subject">פרטי תלמיד</string>
+    <string name="no_email_app">אין אפליקציית מייל מותקנת במכשיר</string>
+    <string name="no_share_app">אין אפליקציה זמינה לשיתוף</string>
+
+    <!-- שגיאות עריכה -->
+    <string name="error_edit_first_name">שם פרטי אינו תקין</string>
+    <string name="error_edit_last_name">שם משפחה אינו תקין</string>
+
+    <!-- תבניות טקסט למייל ולשיתוף -->
+    <string name="share_details_template">פרטי התלמיד:\n%s</string>
+    <string name="choose_major">Choose your major</string>
 </resources>
